@@ -26,7 +26,6 @@
 | `title`       | string    | not null |
 | `duration`    | string    | not null |
 | `rating`      | integer   | not null |
-| `title`       | string    | not null |
 | `created_at`  | datetime  | not null |
 
 * `userId` references `users`.
