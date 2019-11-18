@@ -7,9 +7,10 @@ The motorcycling community consists of passionate enthusiasts who go on "rides" 
 
 * [Functionality and MVP](https://github.com/thejenkdog/ride/wiki/Functionality-and-MVP)
 * [Technologies and Technical Challenges](https://github.com/thejenkdog/ride/wiki/Technologies-and-Technical-Challenges)
+* [Group Members and Work Breakdown](https://github.com/thejenkdog/ride/wiki/Group-Members-and-Work-Breakdown)
 * [Schema](https://github.com/thejenkdog/ride/wiki/Schema)
 * [Sample State](https://github.com/thejenkdog/ride/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/thejenkdog/ride/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/thejenkdog/ride/wiki/Backend-Routes)
-* [Group Members and Work Breakdown](https://github.com/thejenkdog/ride/wiki/Group-Members-and-Work-Breakdown)
+
 
