@@ -5,8 +5,7 @@
 | `username`        | string    | not null |
 | `email`           | string    | not null |
 | `location`        | string    | not null |
-| `password_digest` | string    | not null |
-| `session_token`   | string    | not null |
+| `password`        | string    | not null |
 | `created at`      | datetime  | not null |
 | `saved rides`     | array     | not null |
 
