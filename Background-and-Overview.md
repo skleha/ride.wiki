@@ -1,6 +1,7 @@
-*Welcome to the Ride wiki<br></br>
+*Welcome to the Ride wiki!*<br></br>
 <br></br>
-These documents outline a project for a webapp, Ride, a social media platform for users to post and rate motorcycle rides.  The MVP list identifies key deliverables of the webapp, and the schema shows the organization of the backend.  This MERN project makes use of a MongoDB, Express, React and Node technologies. Go ahead, take the app out for a spin and remember to ride safe!*
+The motorcycling community consists of passionate enthusiasts who go on "rides" during their free time.  A "ride" is thus one thing that all riders search for, plan for and finally do on a Saturday morning, a whole weekend or weeklong vacation. 
+ The best rides are off-the-beaten-track, less traveled by other motorists, have a few curves and straight-aways to open the throttle, and perhaps feature scenic vistas.  These rides are hard to find.  Our application, "Ride", will enable our users, members of the motorcycling community, to create a ride on a map and share it with other users. Other users can then search for rides in their area, save favorite rides for future reference, and review/rate rides on the site -- "best ride in Petaluma!" or "has too many commuters during the week".  Users of the application will have a greater number of rides in the area to explore, and take their passion to next level.
 
 # Ride Design Documents
 
