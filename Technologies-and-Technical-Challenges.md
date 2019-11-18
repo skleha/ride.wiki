@@ -2,7 +2,7 @@ Ride's core functionality is accessible via a web application, with a back end b
 
 #### Backend Technical Challenges
   * **Data Storage.** The application will store ride data which, among other things, consists of a a collection of waypoints.  These waypoints will be stored in MongoDB.
-  * In a "create ride" or "edit ride" action, ride data must be successfully retrieved from the front end and stored successfully in the database, creating a new ride object or overwriting an existing ride object. 
+  * **Data Capture and Manipulation.** In a "create ride" or "edit ride" action, ride data must be successfully retrieved from the front end and stored successfully in the database, creating a new ride object or overwriting an existing ride object. 
 
 #### Frontend Technical Challenges
   * **Creating a ride.**  To do this there will be a map provided by the Google Maps API on the "create ride" section of the site.  The user will input start and end points.  The Google Maps API will automatically provide a route between the two points, which is likely not the route our user wishes to show.  The user will drag the drawn route to the specific roads and landmarks and waypoints that our user wishes to feature.  The user will be able save this custom route between start and end points.
