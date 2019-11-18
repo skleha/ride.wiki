@@ -11,7 +11,7 @@
 | saved rides     | array     | not null |
 
 * a `user` has many `rides`.
-* a `user` has many `reviews`.
+* a `user` has many `reviews`.<br></br>
 
 ## `rides`
 
@@ -28,7 +28,7 @@
 
 * `userId` references `users`.
 * a `ride` has many `reviews`.
-* a `ride` has many `waypoints`.
+* a `ride` has many `waypoints`.<br></br>
 
 ## `reviews`
 
@@ -40,7 +40,7 @@
 | description | string    | not null |
 
 * `rideId` references `rides`.
-* `userId` references `users`.
+* `userId` references `users`.<br></br>
 
 
 ## `waypoints`
