@@ -12,6 +12,7 @@
 
 * a `user` has many `rides`.
 * a `user` has many `reviews`.<br></br>
+<br></br>
 
 ## `rides`
 
@@ -29,6 +30,7 @@
 * `userId` references `users`.
 * a `ride` has many `reviews`.
 * a `ride` has many `waypoints`.<br></br>
+<br></br>
 
 ## `reviews`
 
@@ -41,7 +43,7 @@
 
 * `rideId` references `rides`.
 * `userId` references `users`.<br></br>
-
+<br></br>
 
 ## `waypoints`
 
