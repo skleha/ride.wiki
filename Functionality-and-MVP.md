@@ -1,4 +1,4 @@
-*Ride is a social media platform that allows motorcyclists to create and share a map of the rides that they have ridden.  All members of the community can view, review and rate the rides on the platform.*
+*"Ride" is a social media platform that allows motorcyclists to create and share a map of the rides that they have ridden.  All members of the community can view, review and rate the rides on the platform.*
 
 
 ### 1. Hosting on Heroku/Set Up<br></br>
