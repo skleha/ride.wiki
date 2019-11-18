@@ -17,7 +17,7 @@
 
  Column Name   | Data Type | Details  |
 |---------------|-----------|----------|
-| Waypoints   | array     | not null |
+| waypoints   | array     | not null |
 | userId      | integer   | not null |
 | description | string    | not null |
 | title       | string    | not null |
