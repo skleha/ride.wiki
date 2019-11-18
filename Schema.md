@@ -10,6 +10,9 @@
 | created at      | datetime  | not null |
 | saved rides     | array     | not null |
 
+* a `user` has many `rides`.
+* a `user` has many `reviews`.
+
 ## `rides`
 
  Column Name   | Data Type | Details  |
@@ -23,6 +26,10 @@
 | title       | string    | not null |
 | created_at  | datetime  | not null |
 
+* `userId` references `users`.
+* a `ride` has many `reviews`.
+* a `ride` has many `waypoints`.
+
 ## `reviews`
 
 | Column Name   | Date Type | Details  |
@@ -31,6 +38,10 @@
 | userId      | integer   | not null |
 | rating      | integer   | not null |
 | description | string    | not null |
+
+* `rideId` references `rides`.
+* `userId` references `users`.
+
 
 ## `waypoints`
 
@@ -41,3 +52,5 @@
 | category  | string    | not null |
 | description | string    | not null |
 | rideId      | integer   | not null |
+
+* `rideId` references `rides`.
