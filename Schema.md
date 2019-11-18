@@ -10,6 +10,8 @@
 | created at      | datetime  | not null |
 | saved rides     | array     | not null |
 
+* index on `username, unique: true`.
+* index on `email, unique: true`.
 * a `user` has many `rides`.
 * a `user` has many `reviews`.<br></br>
 <br></br>
