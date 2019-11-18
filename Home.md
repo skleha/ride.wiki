@@ -5,7 +5,7 @@ These documents outline a project for a webapp, Ride, a social media platform fo
 # Ride Design Documents
 
 * MVP List
-* Schema
+* [Schema](https://github.com/thejenkdog/ride/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend Routes
