@@ -1,11 +1,11 @@
 ## API Endpoints
 ### Users
-* POST `/api/users` -Signing up a user
+* POST `/api/users/register` -Signing up a user
 * GET `/api/users/:userId` -User Show
 * PATCH `/api/users/:userId` -Updating User
 * DELETE `/api/users/:userId` -Deleting User
 ### Session
-* POST `/api/session` -Creating New Session for Existing User
+* POST `/api/users/login` -Creating New Session for Existing User
 * DELETE `/api/session` -Closing the Current Session for Existing User
 ### Rides
 * GET `/api/rides` -Ride Index
