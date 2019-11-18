@@ -11,4 +11,5 @@ The motorcycling community consists of passionate enthusiasts who go on "rides" 
 * [Sample State](https://github.com/thejenkdog/ride/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/thejenkdog/ride/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/thejenkdog/ride/wiki/Backend-Routes)
+* [Group Members and Work Breakdown](https://github.com/thejenkdog/ride/wiki/Group-Members-and-Work-Breakdown)
 
