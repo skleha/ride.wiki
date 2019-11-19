@@ -19,10 +19,10 @@
 
  Column Name   | Data Type | Details  |
 |---------------|-----------|----------|
+| `title`       | string    | not null |
 | `waypoints`   | array     | not null |
 | `userId`      | integer   | not null |
 | `description` | string    | not null |
-| `title`       | string    | not null |
 | `duration`    | string    | not null |
 | `rating`      | integer   | not null |
 | `created_at`  | datetime  | not null |
