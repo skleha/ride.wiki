@@ -21,7 +21,7 @@
 |---------------|-----------|----------|
 | `title`       | string    | not null |
 | `waypoints`   | array     | not null |
-| `userId`      | integer   | not null |
+| `authorId`      | integer   | not null |
 | `description` | string    | not null |
 | `duration`    | string    | not null |
 | `rating`      | integer   | not null |
