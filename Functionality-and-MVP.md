@@ -12,7 +12,7 @@
 * Logged in users can modify and delete own ride<br></br>
 ### 5. Review Section -CRUD
 * Logged in users can post review on a ride
-* Logged in user can delete its own review<br></br>
+* Logged in user can edit her own review<br></br>
 ### 6. Feed
 * Users can view a list of rides
 * Users can view detailed expansion of the individual rides<br></br>
