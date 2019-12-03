@@ -17,4 +17,4 @@
 * Users can view a list of rides
 * Users can view detailed expansion of the individual rides<br></br>
 ### 7. Search
-* User can search rides based on input
+* User can search rides based on text string input
