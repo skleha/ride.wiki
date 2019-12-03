@@ -1,7 +1,7 @@
 *"Ride" is a web application platform that allows motorcyclists to create and share a map of the rides that they have ridden.  All members of the community can view, review and rate the rides on the platform.*
 
 ### 1. Hosting on Heroku/Set Up<br></br>
-### 2. Read Me -Documentation<br></br>
+### 2. Read Me - Documentation<br></br>
 ### 3. New Account creation
 * Users can sign up, sign in and log out
 * Users can use a demo login to try the site
