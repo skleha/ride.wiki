@@ -6,11 +6,11 @@
 * Users can sign up, sign in and log out
 * Users can use a demo login to try the site
 * Users can't generate content unless logged in<br></br>
-### 4. User Create Rides  -CRUD
+### 4. User Creates Rides
 * Logged in users can create rides
 * Logged in users can rate rides
 * Logged in users can modify and delete own ride<br></br>
-### 5. Review Section -CRUD
+### 5. User Creates Reviews
 * Logged in users can post review on a ride
 * Logged in user can edit her own review<br></br>
 ### 6. Feed
