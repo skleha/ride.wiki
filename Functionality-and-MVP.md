@@ -2,7 +2,7 @@
 
 ### 1. Hosting on Heroku/Set Up<br></br>
 ### 2. Read Me - Documentation<br></br>
-### 3. New Account creation
+### 3. New Account Creation
 * Users can sign up, sign in and log out
 * Users can use a demo login to try the site
 * Users can't generate content unless logged in<br></br>
